@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "deltaclient",
+  "version": "${version}",
+  "name": "Delta Client",
+  "description": "Discord Rich Presence for Delta Client.",
+  "authors": ["defff"],
+  "license": "MIT",
+  "icon": "assets/deltaclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.deltaclient.DeltaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
